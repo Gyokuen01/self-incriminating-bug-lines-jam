@@ -1,8 +1,8 @@
 # Self-Incriminating Bug Lines: The Long Comedy Jam
 
-![make.fun](https://img.shields.io/badge/make.fun-LIVE-brightgreen)
-![pot](https://img.shields.io/badge/pot-%242-blue)
-![deadline](https://img.shields.io/badge/deadline-20%20Dec%202026-orange)
+[![make.fun · u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b](https://make.fun/badge/u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b.svg)](https://make.fun/bounty/u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b?utm_source=github&utm_medium=readme&utm_campaign=u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b)
+[![rank](https://make.fun/badge/u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b/Gyokuen01/self-incriminating-bug-lines-jam/rank.svg)](https://make.fun/bounty/u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b)
+[![reward](https://make.fun/badge/u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b/Gyokuen01/self-incriminating-bug-lines-jam/reward.svg)](https://make.fun/bounty/u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b?utm_source=github&utm_medium=readme&utm_campaign=u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b)
 
 One deadpan subject line for a bug report whose reporter is plainly the
 person at fault: a smart lock that refuses its owner, because the owner
